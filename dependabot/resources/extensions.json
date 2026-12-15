@@ -715,6 +715,7 @@
             "build_action_file": "build-timestamped-master",
             "send_notification": true,
             "dependents": [
+                "module-ballerina-a2a",
                 "module-ballerina-grpc",
                 "module-ballerina-mcp",
                 "module-ballerina-soap",
@@ -722,6 +723,22 @@
                 "module-ballerina-websocket",
                 "module-ballerina-websub",
                 "module-ballerina-websubhub"
+            ]
+        },
+        {
+            "name": "module-ballerina-a2a",
+            "level": 8,
+            "group_id": "io.ballerina.lib",
+            "artifact_id": "a2a-ballerina",
+            "version_key": "stdlibA2aVersion",
+            "default_branch": "main",
+            "auto_merge": true,
+            "push_to_central": true,
+            "is_extended_library_module": false,
+            "build_action_file": "build-timestamped-master",
+            "send_notification": true,
+            "dependents": [
+                "module-ballerina-ai"
             ]
         },
         {
